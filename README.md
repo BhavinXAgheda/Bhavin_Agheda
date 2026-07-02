@@ -1,80 +1,113 @@
 # Hey 👋, I'm Bhavin Agheda
 
-### 🚀 AI Engineer | GenAI Builder | Data Analytics Enthusiast
+### 🚀 AI Engineer | GenAI Developer | Backend Engineer
 
 ---
 
 ### 👨‍💻 About Me
 
-* 🎓 B.Tech IT @ Gyanmanjari Innovative University (2023–2026)
-* 🤖 Passionate about building **AI-powered real-world solutions**
-* 🔭 Currently working on **LLM-based systems & AI agents (RAG, MCP)**
-* 🌱 Exploring **Advanced GenAI, Deep Learning & System Design**
-* 👯 Looking to collaborate on **AI, Open Source & SaaS Projects**
-* 💡 Strong focus on **end-to-end AI pipelines (data → model → deployment)**
-
-![code](https://github.com/user-attachments/assets/ff0f7220-548f-4a9a-9876-47a12651f7c8)
-
+* 🎓 B.Tech in Information Technology from Gyanmanjari Innovative University
+* 🤖 Building AI-powered products using LLMs, RAG, MCP, and modern backend systems
+* 🔭 Interested in AI Agents, Knowledge Retrieval Systems, Automation Platforms, and Scalable Backend Architecture
+* 🌱 Currently exploring advanced GenAI systems, distributed architectures, and production-grade AI applications
+* 💡 Focused on building practical AI solutions that solve real business problems
 
 ---
 
 ### 🧠 Tech Stack
 
-**Languages:**
-Python | SQL | Java | JavaScript
+#### Languages
+Python • JavaScript • Java • SQL
 
-**AI / ML:**
-Machine Learning | Deep Learning | TensorFlow | PyTorch | Scikit-learn
+#### Generative AI
+LLMs • RAG • LangChain • LangGraph • MCP • LlamaIndex • Prompt Engineering • Hugging Face
 
-**Generative AI:**
-LLMs | RAG | LangChain | MCP | HuggingFace | Prompt Engineering
+#### Backend Development
+FastAPI • REST APIs • Async Programming • WebSockets • API Integrations
 
-**Data & Analytics:**
-Pandas | NumPy | Power BI | Plotly | EDA | ETL
+#### System Design & Architecture
+Event-Driven Systems • Background Jobs • Queues • RBAC • JWT • OAuth 2.0 • Caching
 
-**Backend & Tools:**
-FastAPI | Docker | AWS | Git | PostgreSQL | Vector DB
+#### Databases
+PostgreSQL • MySQL • ChromaDB • FAISS • Pinecone
 
----
+#### Cloud & DevOps
+Docker • AWS • CI/CD • Git • GitHub
 
-### 🚀 Featured Projects
-
-🔹 **AgriShield – AI Crop Disease Detection**
-
-* Built CNN model with **92% accuracy**
-* Reduced misdiagnosis by **30%**
-* Real-world impact: Helps farmers improve crop yield
-
-🔹 **AI Blog MCP Agent**
-
-* Built **autonomous AI agent** with search + scraping + LLM
-* Combines **live web data + local models** for better answers
-
-🔹 **Ed-Tech AI Q&A System**
-
-* Built RAG-based system using **LangChain + FAISS**
-* Instant answers for students via semantic search
+#### Data Collection & Automation
+Scrapy • Playwright • Workflow Automation
 
 ---
 
-### 🏆 Achievements
+## 🚀 Featured Projects
 
-* 🥈 Runner-Up – HackNUthon 2025 (State Level)
-* 🏆 Winner – TechManjari 2025
-* ⭐ Technical Excellence Award
-* 💼 Work Appreciation Award (GMIU)
+### 🔹 INFRAG – Knowledge Retrieval Platform
+
+* Built a multi-tenant RAG platform for enterprise knowledge management
+* Supports documents, websites, Gmail, and N8N integrations
+* Implemented hybrid retrieval, reranking, vector indexing, and multi-LLM orchestration
+* Built scalable FastAPI backend with PostgreSQL and ChromaDB
+* Developed embeddable AI chat and search widgets
+
+**Tech:** Python, FastAPI, PostgreSQL, ChromaDB, Redis, OpenAI, Ollama, React
 
 ---
 
-### 📫 Connect With Me
+### 🔹 Multi Gmail MCP
 
-* 📧 Email: [bhavinagheda07@gmail.com](mailto:bhavinagheda07@gmail.com)
-* 💼 LinkedIn: https://www.linkedin.com/in/bhavin-agheda-2740a0251
-* 💻 GitHub: https://github.com/BhavinXAgheda
-* 🧠 LeetCode: https://leetcode.com/u/Bhavin_Agheda/
+* Built a multi-account Gmail automation platform
+* Manage multiple Gmail accounts from MCP-compatible clients
+* AI-powered email drafting, thread analysis, and follow-up tracking
+* Integrated Gmail APIs with secure OAuth 2.0 authentication
+
+**Tech:** Python, Node.js, Gmail API, MCP, OAuth 2.0
+
+---
+
+### 🔹 AI Driven Crop Disease Detection
+
+* Built CNN and R-CNN based crop disease detection system
+* Achieved 95.5% model accuracy
+* Supports early disease detection and improves agricultural productivity
+* Designed to assist farmers with faster diagnosis and intervention
+
+**Tech:** Python, Deep Learning, Flask, JavaScript, Google Colab
+
+---
+
+## 💼 Experience
+
+### AI-ML Intern @ NITSAN Technologies LLP
+
+* Built MCP servers, RAG systems, and AI-powered automation tools
+* Developed scalable backend APIs using FastAPI and PostgreSQL
+* Designed document ingestion, embedding generation, vector search, and retrieval pipelines
+* Built web crawling and content ingestion systems using Scrapy and Playwright
+* Developed AI workflows for automated issue analysis, code remediation, Git operations, and PR creation
+
+---
+
+## 🏆 Achievements
+
+* 🥈 2nd Runner-Up — HackNUthon 2025
+* 🏆 Winner — TechManjari 2025
+* ⭐ Technical Excellence Award (GMIU)
+* 💼 Appreciation Award (GMIU)
+
+---
+
+## 📫 Connect With Me
+
+📧 Email: bhavinagheda007@gmail.com
+
+💼 LinkedIn: www.linkedin.com/in/bhavin-agheda-2740a0251
+
+💻 GitHub: github.com/BhavinXAgheda
+
+🧠 LeetCode: leetcode.com/u/Bhavin_Agheda
 
 ---
 
 ### 🔥 Vision
 
-> Building intelligent systems that don’t just predict — but **think, act, and solve real-world problems.**
+> Building intelligent systems that can retrieve, reason, automate, and solve real-world problems at scale.
