@@ -1,6 +1,6 @@
 # Hey 👋, I'm Bhavin Agheda
 
-### 🚀 AI Engineer | GenAI Developer | Backend Engineer
+### AI Engineer | AI Agents, RAG & LLM Systems, MCP Servers
 
 ---
 
