@@ -59,10 +59,8 @@ Deep learning application for crop disease detection using CNNs, helping identif
 ## 📫 Connect
 
 🌐 **Portfolio**  
-https://bhavinagheda.net
-
+https://bhavinagheda.netlify.app/
 💼 **LinkedIn**  
-https://linkedin.com/in/bhavin-agheda-2740a0251
-
+www.linkedin.com/in/bhavinagheda
 📧 **Email**  
 bhavinagheda007@gmail.com
