@@ -1,10 +1,10 @@
 # Hey, I'm Bhavin 👋
 
-I build AI applications with Python. Most of my work revolves around AI agents, RAG systems, MCP servers, and backend development. I enjoy taking an idea from scratch and turning it into something people can actually use.
+I'm an AI Engineer who enjoys building AI agents, RAG systems, MCP servers, and backend applications with Python. Most of my projects start with a real problem and end with something people can actually use.
 
 ---
 
-## 🚀 What I Build
+## 🚀 What I Enjoy Building
 
 - AI Agents
 - RAG Applications
@@ -17,7 +17,7 @@ I build AI applications with Python. Most of my work revolves around AI agents, 
 
 ## 🛠️ Tech Stack
 
-### 💻 Programming Languages
+### 💻 Languages
 `Python` • `JavaScript` • `SQL`
 
 ### 🤖 AI & LLMs
@@ -29,7 +29,7 @@ I build AI applications with Python. Most of my work revolves around AI agents, 
 ### 📊 Data Science
 `Pandas` • `NumPy` • `Data Analysis` • `Feature Engineering` • `Model Evaluation`
 
-### ⚙️ Backend Development
+### ⚙️ Backend
 `FastAPI` • `REST APIs` • `Async Programming` • `WebSockets` • `OAuth 2.0`
 
 ### 🗄️ Databases & Vector Stores
@@ -46,13 +46,13 @@ I build AI applications with Python. Most of my work revolves around AI agents, 
 ## 🌟 Featured Projects
 
 ### 🧠 INFRAG
-Enterprise RAG platform that transforms documents, websites, Gmail, and Google Drive into AI-powered knowledge bases with hybrid retrieval and multi-LLM support.
+Enterprise RAG platform for building AI-powered knowledge bases from documents, websites, Gmail, and Google Drive using hybrid retrieval and multiple LLM providers.
 
 ### 📧 Multi Gmail MCP
-MCP server that enables AI clients to securely manage multiple Gmail accounts with email search, drafting, thread analysis, and follow-up tracking.
+MCP server that enables AI clients to securely interact with multiple Gmail accounts for email search, drafting, thread analysis, and follow-up workflows.
 
 ### 🌱 AI Crop Disease Detection
-Deep learning application for crop disease detection using CNNs, helping identify diseases from plant images with high accuracy.
+Deep learning application that detects crop diseases from plant images and provides treatment recommendations.
 
 ---
 
@@ -60,7 +60,9 @@ Deep learning application for crop disease detection using CNNs, helping identif
 
 🌐 **Portfolio**  
 https://bhavinagheda.netlify.app/
+
 💼 **LinkedIn**  
-www.linkedin.com/in/bhavinagheda
+https://linkedin.com/in/bhavinagheda
+
 📧 **Email**  
 bhavinagheda007@gmail.com
